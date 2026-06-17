@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: mongodb-demo
+  data:
+    mongodb:
+      uri: mongodb://admin:123456@localhost:27017/mongodb_demo?authSource=admin
